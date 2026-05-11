@@ -1,0 +1,15 @@
+@import "tailwindcss";
+* {
+  box-sizing: border-box;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+  color: #0d0d0d;
+  background-color: #faf7f2;
+  color-scheme: dark;
+}
+
+.font-new{
+  font-family: 'Courier New', Courier, monospace;
+}

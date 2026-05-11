@@ -1,0 +1,6 @@
+-> installing process
+npm i
+npm run dev
+
+-> deployed on vercel
+link is: quiz-letmegrab.vercel.app
